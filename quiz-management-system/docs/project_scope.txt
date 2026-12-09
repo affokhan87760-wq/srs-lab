@@ -1,0 +1,16 @@
+QUIZ MANAGEMENT SYSTEM
+PROJECT SCOPE
+
+IN SCOPE:
+1. Teacher registration and login.
+2. Creating and publishing quizzes.
+3. Adding questions and answers.
+4. Students attempting quizzes.
+5. Automatic score calculation.
+6. Students viewing quiz results.
+
+OUT OF SCOPE:
+1. Online payments.
+2. Video lectures.
+3. Live online classes.
+4. External LMS integration.

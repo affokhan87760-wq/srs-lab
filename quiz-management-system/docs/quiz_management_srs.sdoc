@@ -1,0 +1,51 @@
+[DOCUMENT]
+TITLE: Quiz Management System SRS
+
+[REQUIREMENT]
+UID: QUIZ-001
+TITLE: Problem Statement
+STATEMENT: >>>
+Teachers need an easy way to create quizzes, share them with students, check answers, and review results. Managing quizzes manually can take extra time and effort. Students also need a simple way to attempt quizzes and view their scores. The Quiz Management System will organize these activities in one place.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-002
+TITLE: System Vision
+STATEMENT: >>>
+The Quiz Management System will provide a simple platform where teachers can create and manage quizzes, while students can attempt quizzes and view their results. It will make quiz management easier, faster, and more organized.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-003
+TITLE: Faster Quiz Creation
+STATEMENT: >>>
+The system shall allow teachers to create and publish a quiz within 5 minutes.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-004
+TITLE: Automatic Result Calculation
+STATEMENT: >>>
+The system shall automatically calculate and display students' quiz scores immediately after quiz submission.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-005
+TITLE: Student Result Access
+STATEMENT: >>>
+The system shall allow students to view their quiz results after completing a quiz.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-006
+TITLE: In Scope
+STATEMENT: >>>
+The project includes teacher registration and login, quiz creation, adding questions and answers, publishing quizzes, student quiz attempts, automatic score calculation, and viewing quiz results.
+<<<
+
+[REQUIREMENT]
+UID: QUIZ-007
+TITLE: Out of Scope
+STATEMENT: >>>
+The project does not include online payment, video lectures, live classes, or integration with external learning management systems.
+<<<

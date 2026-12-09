@@ -1,0 +1,23 @@
+QUIZ MANAGEMENT SYSTEM
+STAKEHOLDER REGISTER
+
+1. University Teacher / Instructor
+
+Role:
+Creates quizzes, adds questions, publishes quizzes, and checks student results.
+
+Interests:
+- Easy quiz creation
+- Accurate result calculation
+- Quick access to student performance
+
+2. University Students
+
+Role:
+Attempt quizzes and view their results.
+
+Interests:
+- Easy access to quizzes
+- Simple quiz interface
+- Accurate scores
+- Quick result access

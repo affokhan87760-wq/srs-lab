@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+
+actor Teacher
+actor Student
+
+rectangle "Quiz Management System" {
+}
+
+Teacher --> "Quiz Management System" : Create and manage quizzes
+Teacher <-- "Quiz Management System" : View student results
+
+Student --> "Quiz Management System" : Attempt quizzes
+Student <-- "Quiz Management System" : View quiz scores
+
+@enduml
