@@ -1,0 +1,17 @@
+QUIZ MANAGEMENT SYSTEM
+POWER-INTEREST GRID
+
+1. TEACHER
+Power: High
+Interest: High
+Strategy: Manage closely.
+
+2. STUDENT
+Power: Low
+Interest: High
+Strategy: Keep informed.
+
+3. SYSTEM ADMINISTRATOR
+Power: High
+Interest: Medium
+Strategy: Keep satisfied.
