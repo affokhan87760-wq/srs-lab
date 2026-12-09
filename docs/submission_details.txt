@@ -1,0 +1,10 @@
+Software Requirements Engineering – Lab 2
+
+GitHub Repository:
+https://github.com/affokhan87760-wq/srs-lab
+
+Latest Commit Hash:
+d566d21
+
+Branch:
+main
