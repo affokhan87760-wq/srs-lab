@@ -4,4 +4,6 @@ TITLE: Hello World SRS
 [REQUIREMENT]
 UID: REQ-001
 TITLE: Greeting
-STATEMENT: The system shall display "Hello, World" on startup.
+STATEMENT: >>>
+The system shall display "Welcome to UniRide" on startup.
+<<<
