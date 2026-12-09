@@ -1,0 +1,52 @@
+[DOCUMENT]
+TITLE: UniRide Vision and Scope
+
+[REQUIREMENT]
+UID: UNI-001
+TITLE: Problem Statement
+STATEMENT: >>>
+Students and staff at the university depend on approximately 25 buses for daily transportation. Currently, seat registration is managed through paper records, and transport fees are paid at the counter. Staff may take up to three working days to complete seat registration. Passengers cannot easily know bus availability or location, causing uncertainty and overcrowding on some routes. Parents also have no reliable way to confirm whether their children have boarded the bus. Fee disputes consume time for transport and accounts staff, while the university lacks reliable route-demand information for transport planning.
+<<<
+
+[REQUIREMENT]
+UID: UNI-002
+TITLE: UniRide Vision
+STATEMENT: >>>
+For students, staff and parents who need dependable daily transport, UniRide is a campus transport management system that lets users book a seat, see fee status and follow bus status in one place. Unlike paper registers and counter payments, UniRide gives the transport office live seat availability and demand data for every route.
+<<<
+
+[REQUIREMENT]
+UID: UNI-003
+TITLE: Faster Seat Registration
+STATEMENT: >>>
+The system shall reduce staff seat registration time at semester start from approximately three working days to under one hour within one academic term.
+<<<
+
+[REQUIREMENT]
+UID: UNI-004
+TITLE: Reduce Fee Disputes
+STATEMENT: >>>
+The system shall reduce monthly transport fee disputes by at least 70 percent within two academic terms.
+<<<
+
+[REQUIREMENT]
+UID: UNI-005
+TITLE: Reduce Bus Overcrowding
+STATEMENT: >>>
+The system shall reduce the percentage of bus trips carrying more passengers than available seats to below 5 percent within one academic term.
+<<<
+
+[REQUIREMENT]
+UID: UNI-006
+TITLE: In Scope
+STATEMENT: >>>
+The project includes seat booking and cancellation, student transport fee payment status, driver trip start and end reporting, and passenger lists for each bus for gate security.
+<<<
+
+[REQUIREMENT]
+UID: UNI-007
+TITLE: Out of Scope
+STATEMENT: >>>
+The project does not include route planning or optimisation, vehicle maintenance management, driver payroll management, or building a payment gateway.
+<<<
+
