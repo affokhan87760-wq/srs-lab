@@ -1,0 +1,22 @@
+Software Requirements Engineering – Lab 2
+Home Assignment: Candidate Systems
+
+1. Quiz Management System
+Stakeholders:
+- University Teacher / Instructor
+- University Students
+
+2. Student Management System
+Stakeholders:
+- Department Admin
+- University Students
+
+3. Online Examination System
+Stakeholders:
+- Course Instructor
+- University Students
+
+Selected Project: Quiz Management System
+
+Reason for Selection:
+I selected the Quiz Management System because it can help teachers create quizzes, students attempt quizzes, and teachers check results easily.
