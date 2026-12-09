@@ -1,0 +1,12 @@
+UniRide – Six-Point Review Checklist
+
+1. Problem clearly explained without suggesting a solution: PASS
+2. Three measurable objectives included: PASS
+3. Target users (students, staff and parents) identified: PASS
+4. Project scope clearly defined: PASS
+5. No unnecessary design or implementation details: PASS
+6. Document is easy to read within one minute: PASS
+
+Review Result: All six checklist points passed.
+Project: UniRide
+Lab: Software Requirements Engineering – Lab 2
