@@ -1,17 +1,38 @@
 QUIZ MANAGEMENT SYSTEM
 POWER-INTEREST GRID
 
-1. TEACHER
-Power: High
-Interest: High
+HIGH POWER / HIGH INTEREST
+1. STK-01 Teacher / Instructor
 Strategy: Manage closely.
+Reason: Teachers directly use the system and depend on its quiz management functions.
 
-2. STUDENT
-Power: Low
-Interest: High
-Strategy: Keep informed.
-
-3. SYSTEM ADMINISTRATOR
-Power: High
-Interest: Medium
+HIGH POWER / LOW INTEREST
+2. STK-03 System Administrator
 Strategy: Keep satisfied.
+Reason: The administrator has control over system operation but may not use quiz functions regularly.
+
+3. STK-04 University Management
+Strategy: Keep satisfied.
+Reason: Management has decision-making authority but does not use the system daily.
+
+LOW POWER / HIGH INTEREST
+4. STK-02 University Students
+Strategy: Keep informed.
+Reason: Students regularly attempt quizzes but have limited decision-making authority.
+
+5. STK-06 Examination Department
+Strategy: Keep informed.
+Reason: The department needs accurate quiz results but has limited control over the system.
+
+LOW POWER / LOW INTEREST
+6. STK-07 Parents / Guardians
+Strategy: Monitor.
+Reason: Parents are indirectly affected and do not use the system directly.
+
+7. STK-08 Internet Service Provider
+Strategy: Monitor.
+Reason: The provider supplies internet services but has limited involvement in quiz activities.
+
+8. STK-05 IT Support Staff
+Strategy: Monitor.
+Reason: IT support staff have limited influence and interest in the quiz system.

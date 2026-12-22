@@ -1,16 +1,31 @@
 @startuml
 left to right direction
 
-actor Teacher
-actor Student
+rectangle "Quiz Management System" as S
 
-rectangle "Quiz Management System" {
-}
+actor Teacher as T
+actor Student as ST
+actor "System Administrator" as A
+actor "University Management" as M
+actor "IT Support Staff" as IT
+actor "Examination Department" as E
 
-Teacher --> "Quiz Management System" : Create and manage quizzes
-Teacher <-- "Quiz Management System" : View student results
+T --> S : Quiz questions and settings
+S --> T : Student result reports
 
-Student --> "Quiz Management System" : Attempt quizzes
-Student <-- "Quiz Management System" : View quiz scores
+ST --> S : Quiz answers
+S --> ST : Quiz questions and scores
+
+A --> S : User account details
+S --> A : System status reports
+
+M --> S : Assessment policies
+S --> M : Performance summary reports
+
+IT --> S : Technical issue reports
+S --> IT : Error and system logs
+
+E --> S : Examination schedules
+S --> E : Student result records
 
 @enduml

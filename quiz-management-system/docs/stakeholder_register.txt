@@ -1,23 +1,66 @@
 QUIZ MANAGEMENT SYSTEM
 STAKEHOLDER REGISTER
 
-1. University Teacher / Instructor
+1. STK-01
+Stakeholder: Teacher / Instructor
+Category: User
+Interest: High
+Influence: High
+Concerns: Teachers want to create quizzes easily and check student results accurately.
+Strategy: Manage closely.
 
-Role:
-Creates quizzes, adds questions, publishes quizzes, and checks student results.
+2. STK-02
+Stakeholder: University Students
+Category: User
+Interest: High
+Influence: Low
+Concerns: Students want to attempt quizzes easily and view their scores.
+Strategy: Keep informed.
 
-Interests:
-- Easy quiz creation
-- Accurate result calculation
-- Quick access to student performance
+3. STK-03
+Stakeholder: System Administrator
+Category: Operator
+Interest: Medium
+Influence: High
+Concerns: The system should remain available and work properly.
+Strategy: Keep satisfied.
 
-2. University Students
+4. STK-04
+Stakeholder: University Management
+Category: Sponsor
+Interest: Medium
+Influence: High
+Concerns: The system should support university assessment activities.
+Strategy: Keep satisfied.
 
-Role:
-Attempt quizzes and view their results.
+5. STK-05
+Stakeholder: IT Support Staff
+Category: Operator
+Interest:  Low
+Influence: Low
+Concerns: Technical problems should be resolved when they occur.
+Strategy: Monitor.
 
-Interests:
-- Easy access to quizzes
-- Simple quiz interface
-- Accurate scores
-- Quick result access
+6. STK-06
+Stakeholder: Examination Department
+Category: User
+Interest: High
+Influence: Medium
+Concerns: Quiz results should be accurate and available for examination records.
+Strategy: Keep informed.
+
+7. STK-07
+Stakeholder: Parents / Guardians
+Category: Affected
+Interest: Low
+Influence: Low
+Concerns: They want students' academic progress to be assessed fairly.
+Strategy: Monitor.
+
+8. STK-08
+Stakeholder: Internet Service Provider
+Category: Supplier
+Interest: Low
+Influence: Low
+Concerns: Internet services should be used reliably.
+Strategy: Monitor.
